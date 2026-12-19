@@ -1,12 +1,16 @@
 # Northlight Kennel Demo
 
+Live demo: https://bobra2019-dot.github.io/northlight-demo/
+
+Banner downloads and post editor: https://bobra2019-dot.github.io/northlight-demo/?promo=1
+
 Website orders: [@Kapriia](https://t.me/Kapriia).
 
-This repository contains the compiled static website, not the source project.
-The JavaScript and CSS are embedded in index.html. Photos and fonts load from external providers.
+This repository contains compiled static files, not the React source project.
+GitHub Pages publishes from the root of main.
 
-The kennel content is illustrative. The inquiry and newsletter forms are UI demonstrations and do not send messages.
-Actual website orders use the separate Telegram contact above.
+The promo directory contains a GIF, silent MP4, JPEG poster, two post templates and a ZIP kit.
+Add your own portfolio URL before publishing the template. The editor stores that URL only in your browser.
 
-GitHub Pages publishes from the root of the default branch.
-To update the website, replace index.html with a new compiled build.
+The kennel content is illustrative. Inquiry and newsletter forms demonstrate UI behavior only and do not send messages.
+Photos and fonts load from external providers. Actual website orders use the separate Telegram contact above.
